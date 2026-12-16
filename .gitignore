@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+data/
+train.csv
+test.csv
+**/model_b/validation.csv
+sample_submission.csv
+runs/
+.venv/
+*.zip
