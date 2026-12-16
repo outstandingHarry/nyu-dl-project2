@@ -1,0 +1,5 @@
+Model,Easy,Medium,Hard,Total
+Frozen Qwen,95,42,3,140
+Supplied GRPO,96,43,2,141
+Grid SFT epoch 2,100,100,94,294
+Grid SFT + GRPO,100,100,95,295

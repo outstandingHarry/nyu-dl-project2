@@ -1,0 +1,8 @@
+run,total,easy,medium,hard,invalid
+v6,295,100,100,95,0
+early_sft2,290,99,100,91,0
+early_grpo,290,99,100,91,0
+complement_sft2,289,100,100,89,2
+complement_grpo,288,100,100,88,3
+early_sft1,274,100,100,74,2
+complement_sft1,258,100,100,58,8

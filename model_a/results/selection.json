@@ -1,0 +1,11 @@
+{
+  "winner": "grid_grpo",
+  "metrics": {
+    "easy": 100,
+    "medium": 100,
+    "hard": 95,
+    "total": 295,
+    "invalid": 0
+  },
+  "invalid_test": 0
+}
